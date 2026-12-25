@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+uvicorn>=0.30.0
+sqlalchemy>=2.0.35
+pydantic>=2.9.0
+pytest>=8.0.0
+httpx>=0.27.0
+# Opsionale për PostgreSQL në prodhim (shënohet në docker-compose):
+# psycopg[binary]>=3.2.0
